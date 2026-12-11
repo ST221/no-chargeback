@@ -7,9 +7,9 @@ from pathlib import Path
 MAX_CHARS = 200
 
 FORECAST = (
-    "65% odds: by Dec 31, 2027, news reports confirm a scammer talked an AI "
-    "agent into sending at least 1 BTC. A bank might reverse that payment; "
-    "Bitcoin can't."
+    "60% odds: by Dec 31, 2027, a top-10 Bitcoin mining pool says an AI agent "
+    "now decides, minute by minute, when its miners buy power or switch off: "
+    "agents running Bitcoin, not just paying in it."
 )
 
 
